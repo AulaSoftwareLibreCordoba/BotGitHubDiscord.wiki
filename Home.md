@@ -1,4 +1,4 @@
-Aula de software libre Cordoba es un espacio inclusivo y colaborativo dedicado al desarrollo de aplicaciones en equipo. Nuestro objetivo es brindar un entorno donde cualquier persona interesada en el desarrollo de software pueda unirse, aprender y contribuir a proyectos de código abierto. Fomentamos la colaboración, el intercambio de conocimientos y la creación de aplicaciones innovadoras mediante el trabajo en equipo. 
+Aula de software libre Cordoba es un espacio inclusivo y colaborativo dedicado al desarrollo de aplicaciones en equipo. Nuestro objetivo es brindar un entorno donde cualquier persona interesada en el desarrollo de software pueda unirse, aprender y contribuir a proyectos open source. Fomentamos la colaboración, el intercambio de conocimientos y la creación de aplicaciones innovadoras mediante el trabajo en equipo. 
 
 
 
